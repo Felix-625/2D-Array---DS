@@ -1,1 +1,3 @@
 # 2D-Array---DS
+
+This problem find the maximum sum of hourglass shapes within a 6x6 2D array. The hourglassSum function iterates over all possible hourglass positions, calculates the sum of each hourglass (three elements on top, one in the middle, and three at the bottom), and keeps track of the maximum sum found. The Main method reads the 6x6 array from input, calls the function, and writes the maximum hourglass sum to an output file. Helper methods simplify reading and parsing the input lines into a list of integer lists. Overall, the code efficiently computes the solution using nested loops and basic arithmetic.
